@@ -170,4 +170,4 @@ Each log line includes a timestamp, log level, module name, and message.
 ## Disclaimer
 
 This project is for **educational and testing purposes only**.  
-Always use the testnet — never connect real API credentials.
+
